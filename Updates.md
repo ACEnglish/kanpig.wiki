@@ -1,4 +1,4 @@
-v0.2.0
+# v0.2.0
 *May 21, 2024*
 
 * Up to 40% reduction in runtime
@@ -7,7 +7,7 @@ v0.2.0
 * PathScores now compared with average of size and sequence similarity for increased accuracy
 * Cram files now readable
 
-v0.1.2
+# v0.1.2
 *May 5, 2024*
 
 * New optional hompolymer filter doesn't kmerize long homopolymers
@@ -19,7 +19,7 @@ v0.1.2
   multiple of page size for the BufWriter capacity
   * Fewer bam file opens
 
-v0.1.1
+# v0.1.1
 *Apr 11, 2024*
 
 * The `--no-prune` flag has been changed to `--prune` since not pruning is a better default.
@@ -27,7 +27,7 @@ v0.1.1
   not attempt partials.
 * Partial haplotypes now respect the `--kmer` option.
 
-v0.1.0
+# v0.1.0
 *Apr 9, 2024*
 
 Initial version. Works well enough to freeze.
