@@ -1,3 +1,8 @@
+# v0.2.1
+*in progress*
+
+* Dedicated writing thread
+
 # v0.2.0
 *May 21, 2024*
 
