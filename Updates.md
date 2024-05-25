@@ -2,6 +2,7 @@
 *in progress*
 
 * Dedicated writing thread
+* Updated noodles-vcf now parses non-ATCG reference bases (Issue [#1](https://github.com/ACEnglish/kanpig/issues/1))
 
 # v0.2.0
 *May 21, 2024*
