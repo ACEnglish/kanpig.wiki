@@ -3,7 +3,8 @@
 
 * Dedicated writing thread
 * Updated noodles-vcf now parses non-ATCG reference bases (Issue [#1](https://github.com/ACEnglish/kanpig/issues/1))
-* Default `--out` is stdout to allow easier compression/indexing (`kanpig .. | bcftools sort -O z -o out.vcf.gz`)
+  * IUPAC codes are fixed by kanpig according to vcf specifications
+* Default `--out` is stdout to allow easier compression/indexing (e.g. `kanpig .. | bcftools sort -O z -o out.vcf.gz`)
 
 # v0.2.0
 *May 21, 2024*
