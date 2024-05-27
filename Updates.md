@@ -4,6 +4,7 @@
 * Dedicated writing thread helps reduce memory usage
 * Updated noodles-vcf now parses non-ATCG reference bases (Issue [#1](https://github.com/ACEnglish/kanpig/issues/1))
   * IUPAC codes are fixed by kanpig according to vcf specifications
+* Fixed filtering of symbolic alts
 * Default `--out` is stdout to allow easier compression/indexing (e.g. `kanpig .. | bcftools sort -O z -o out.vcf.gz`)
 * ~8% speed increase from less work in the path-searching
 
