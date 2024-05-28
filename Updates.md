@@ -6,7 +6,7 @@
 * Default `--out` is stdout to allow easier compression/indexing (e.g. `kanpig .. | bcftools sort -O z -o out.vcf.gz`)
 * IUPAC codes are fixed by kanpig according to vcf specifications (Issue [#1](https://github.com/ACEnglish/kanpig/issues/1))
 * Fixed filtering of symbolic alts and BNDs
-
+* Argument validation
 
 # v0.2.0
 *May 21, 2024*
