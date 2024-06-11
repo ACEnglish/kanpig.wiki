@@ -1,5 +1,5 @@
-# v0.2.1
-*in progress*
+# v0.3.0
+*June 11, 2024*
 
 * ~8% speed increase from less work in the path-searching
 * Partial haplotypes bug fix increases accuracy
