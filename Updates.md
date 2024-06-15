@@ -1,3 +1,10 @@
+# v0.3.1
+*in progress*
+
+* New filtering of haplotypes without paths increases accuracy
+* Requiring reads to span the full variant graph window including `--chunksize` buffer increases accuracy
+* New path scoring system with penalty `--factor` reduces split variant representations
+
 # v0.3.0
 *June 11, 2024*
 
