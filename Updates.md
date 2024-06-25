@@ -3,8 +3,10 @@
 
 * New filtering of haplotypes without paths increases accuracy
 * New path [scoring](https://github.com/ACEnglish/kanpig/wiki/Scoring-Function) improves accuracy and consistency
+* ZS and SS FORMAT fields replaced by KS reporting the score
 * Requiring reads to span the full variant graph window including `--chunksize` buffer increases accuracy
 * Exhaustive search of partial haplotypes
+* Faster runtime from removal of redundant path searches
 
 # v0.3.0
 *June 11, 2024*
