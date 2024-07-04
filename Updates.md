@@ -1,5 +1,5 @@
 # v0.3.1
-*in progress*
+*June 25, 2024*
 
 * New filtering of haplotypes without paths increases accuracy
 * New path [scoring](https://github.com/ACEnglish/kanpig/wiki/Scoring-Function) improves accuracy and consistency
