@@ -1,3 +1,11 @@
+# v0.3.2
+*in progress*
+
+* Ensures `--reference` index (`.fai`) exists
+* `--fnmax` and `--pileupmax` parameters for exposed special cases
+* `--minkfreq` paramater now reflects ≥ instead of >
+* SAMPLE columns cleared on reading to reduce memory usage a little bit (or a lot if there are many samples in input VCF)
+
 # v0.3.1
 *June 25, 2024*
 
