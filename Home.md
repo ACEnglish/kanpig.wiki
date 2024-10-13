@@ -4,3 +4,4 @@ Welcome to the kanpig wiki!
 
 - [[Updates|Updates]]
 - [[Scoring Function|Scoring-Function]]
+- [[Creating Project-Level VCFs|Project‐Level-VCF-Pipeline]]
