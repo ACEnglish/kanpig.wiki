@@ -45,13 +45,13 @@ Another optional final filter we can apply is removing regions of the reference 
 Below is an example kanpig command that works generally well for genotyping multi-sample VCFs. 
 ```bash
 kanpig --input variant_graph.vcf.gz \
-            --bam sample.bam \
-            --reference reference.fa \
-            --sample my_sample \
-            --hapsim 0.97 \
-            --chunksize 500 \
-            --maxpaths 1000 \
-            --gpenalty 0.04 \
+       --bam sample.bam \
+       --reference reference.fa \
+       --sample my_sample \
+       --hapsim 0.97 \
+       --chunksize 500 \
+       --maxpaths 1000 \
+       --gpenalty 0.04 \
     | bcftools sort -O z -o sample.vcf.gz
 ```
 Be sure to use the `--ploidy-bed` ([details](https://github.com/ACEnglish/kanpig?tab=readme-ov-file#--ploidy-bed)) if possible. and use `--bed` if you made the bed file in step 3 which excludes regions with high-density of SVs.
