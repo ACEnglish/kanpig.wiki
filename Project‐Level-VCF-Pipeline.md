@@ -29,7 +29,7 @@ tabix collapsed.vcf.gz
 Since kanpig will be replacing all of the genotypes we can remove the sample columns from the VCF. However, we'll keep the first sample column just to make sure the VCF stays compliant.
 
 ```
-gunzip -c collapsed.vcf.gz | cut -f1-9 | bgzip > nosamp.vcf.gz
+gunzip -c collapsed.vcf.gz | cut -f1-10 | bgzip > nosamp.vcf.gz
 ```
 
 Additionally, we can remove large/small variants that kanpig won't be analyzing
