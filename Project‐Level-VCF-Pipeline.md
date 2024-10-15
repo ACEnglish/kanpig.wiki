@@ -55,7 +55,7 @@ kanpig --input variant_graph.vcf.gz \
             --gpenalty 0.04 \
     | bcftools sort -O z -o sample.vcf.gz
 ```
-Be sure to use the `--ploidy-bed` ((details)[https://github.com/ACEnglish/kanpig?tab=readme-ov-file#--ploidy-bed]) if possible. and use `--bed` if you made the bed file in step 3 which excludes regions with high-density of SVs.
+Be sure to use the `--ploidy-bed` ([details](https://github.com/ACEnglish/kanpig?tab=readme-ov-file#--ploidy-bed)) if possible. and use `--bed` if you made the bed file in step 3 which excludes regions with high-density of SVs.
 
 #### Step 5: Creating the pVCF.
 Since kanpig runs on a per-sample basis, you'll have one VCF for each sample. These SVs can be recombined to make the project level VCF. While recombining samples, we can also fill in some basic annotations and remove putative false positive variants which kanpig wasn't able to find support for in any sample.
