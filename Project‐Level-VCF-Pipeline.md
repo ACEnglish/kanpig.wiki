@@ -22,7 +22,6 @@ Next, redundant SVs should be identified and removed from the consolidated VCF i
 
 ```bash
 truvari collapse -i merged.vcf.gz -c removed.vcf.gz --keep common | bcftools sort -O z -o collapsed.vcf.gz
-tabix collapsed.vcf.gz
 ```
 
 ### Step 3 (optional): Clean the VCF
