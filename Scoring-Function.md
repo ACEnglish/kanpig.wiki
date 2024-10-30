@@ -5,11 +5,11 @@ Score(P) = ((SS + SZ) / 2) − (λg ⋅ ∣L(P)−E∣) - (λf ⋅ N)
 ```
 
 The first parameterized penalty (`--gpenalty λg`) helps reduce genotyping split variant representations. For example,
-imagine a window with three variants in its graph of +100bp, -49bp, and -55bp. These variants are pure tandem repeats
-and so +100bp and -49bp makes the same net-change in the haplotype relative to the reference as a single -51bp variant.
-If the haplotype has a single -52bp pileup, the +100bp & -49bp path will have a similarity of 96.0% while the path
-scores will be 94.2% for just the -49bp and 94.5% for just the -55bp. However, with a penalty factor of 0.01 the score
-becomes 95% and with 0.02 it becomes 94% since the path has one more node than the number of pileups. The default
+imagine a window with three variants in its graph of -100bp, +49bp, and -55bp. These variants are pure tandem repeats
+and so -100bp and +49bp makes the same net-change as a single -51bp variant.
+If the haplotype has a single -52bp pileup, the -100bp & +49bp path will have a similarity of 96.0% while the path
+scores will be 94.2% for just the -49bp and 94.5% for just the -55bp. However, with a penalty factor of 0.02 the highest score
+becomes becomes 94% since the path has one more node than the number of pileups. The default
 `--gpenalty` of 0.01 can be interpreted as a 1 percentage point penalty for every non 1-to-1 matched graph node or
 haplotype pileup. For vcfs with a dozen or so samples, a `--gpenalty` 0.02 may be beneficial, and for vcfs with large
 sample sets, 0.03 or higher is recommended.
