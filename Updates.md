@@ -1,10 +1,10 @@
 # v1.0.0
 *in progress*
 
-* New pileup index file format to optionally extract read information from a bam/cram. This allows smaller storage of reads and faster genotyping. Testing shows a 100x (113Gb) bam creates a 157Mb pileup index (`plup`) in 3.5 minutes. Genotyping on the plup takes 4 seconds compared to 2 minutes on the bam. (All tests performed with 16 cores)
+* New pileup index file format (`plup`) to optionally extract read information from a bam/cram. This allows smaller storage of reads and faster genotyping. Testing shows a 100x (113Gb) bam creates a 157Mb `plup.gz` file in 3.5 minutes. Genotyping on the plup takes 4 seconds compared to 2 minutes on the bam. (All tests performed with 16 cores)
 * Subcommands of `kanpig gt` for the genotyper and `kanpig plup` for pileup index generation
 * `kanpig gt --reads` (formerly `--bam`) can accept a .bam, .cram, or .plup.gz file
-* Faster genotyping from bam by ~2x
+* Faster genotyping from bam by ≥2x
 * Ensures `--reference` index (`.fai`) exists
 * `--fnmax` and `--pileupmax` parameters exposed for advanced use cases
 * `--minkfreq` paramater now reflects ≥ instead of >
