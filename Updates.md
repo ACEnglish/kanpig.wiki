@@ -11,6 +11,7 @@
 * SAMPLE columns cleared on reading to reduce memory usage a little bit (or a lot if there are many samples in input VCF)
 * Removed unused `--spanoff` parameter
 * Renamed `--chunksize` to `--neighdist` to better align with manuscript's description of kanpig algorithm
+* Default `--gpenalty` increased to 0.02
 * Fixed minor off-by-one errors for pileup generation
 * `demo/` folder to help users perform small sanity testing
 
