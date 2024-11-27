@@ -6,7 +6,7 @@
 * `kanpig gt --reads` (formerly `--bam`) can accept a .bam, .cram, or .plup.gz file
 * Faster genotyping from bam by ~2x
 * Ensures `--reference` index (`.fai`) exists
-* `--fnmax` and `--pileupmax` parameters for exposed special cases
+* `--fnmax` and `--pileupmax` parameters exposed for advanced use cases
 * `--minkfreq` paramater now reflects ≥ instead of >
 * SAMPLE columns cleared on reading to reduce memory usage a little bit (or a lot if there are many samples in input VCF)
 * Removed unused `--spanoff` parameter
