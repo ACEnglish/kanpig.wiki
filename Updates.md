@@ -1,4 +1,4 @@
-# v1.0.0
+# v1.0.1
 *in progress*
 
 * New pileup index file format (`plup`) to optionally extract read information from a bam/cram. This allows smaller storage of reads and faster genotyping. Testing shows a 100x (113Gb) bam creates a 157Mb `plup.gz` file in 3.5 minutes. Genotyping on the plup takes 4 seconds compared to 2 minutes on the bam. (All tests performed with 16 cores)
@@ -13,7 +13,10 @@
 * `--fnmax` and `--pileupmax` parameters exposed for advanced use cases
 * `--minkfreq` paramater now reflects ≥ instead of >
 * SAMPLE columns cleared on reading to reduce memory usage a little bit (or a lot if there are many samples in input VCF)
-* Removed unused `--spanoff` parameter
+* Removed experimental parameters `--spanoff` `--prune-graph`, and `--try-exact`.
+* New experimental parameter `--one-to-one` will skip graph searching in favor of direct 1-to-1 pileup/variant comparison.
+* New parameter `--maxnodes` will turn on `--one-to-one` when a graph would become too complex to reasonably search.
+* Slightly faster runtime (upto 10% reduction) by only building variant graphs when there are alternate alleles present.
 * Renamed `--chunksize` to `--neighdist` to better align with manuscript's description of kanpig algorithm
 * Default `--gpenalty` increased to 0.02
 * Fixed minor off-by-one errors for pileup generation
