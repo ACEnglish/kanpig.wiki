@@ -1,3 +1,10 @@
+# v1.0.2
+*in progress*
+
+* Fix bug arising from ploidy==1 regions sometimes.
+* UI tweaks, including cleaner `gt` parameters
+* Slight htslib bam record efficiency improvement
+
 # v1.0.1
 *December 10, 2024*
 
