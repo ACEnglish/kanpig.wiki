@@ -1,5 +1,5 @@
 # v1.0.2
-*in progress*
+*January 19, 2025*
 
 * UI tweaks, including cleaner `gt` parameters
 * Slight htslib bam record and other minor efficiency improvement
