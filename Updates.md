@@ -1,3 +1,8 @@
+# v1.0.3
+*in progress*
+
+* Fix score's gpenalty 
+
 # v1.0.2
 *January 19, 2025*
 
