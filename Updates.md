@@ -2,6 +2,7 @@
 *in progress*
 
 * Fix score's gpenalty 
+* Experimental `--squish` changes gpenalty behavior to preferring simpler paths
 
 # v1.0.2
 *January 19, 2025*
