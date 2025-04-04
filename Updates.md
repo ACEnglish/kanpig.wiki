@@ -1,4 +1,4 @@
-# v1.0.3
+# v1.1.0
 *in progress*
 
 * New `--ab` allele balance threshold lowers frequency of assigning erroneous compound heterozygous genotypes
