@@ -1,9 +1,9 @@
 # v1.0.3
 *in progress*
 
-* Fix score's gpenalty 
-* Experimental `--squish` changes gpenalty behavior to preferring simpler paths
 * New `--ab` allele balance threshold lowers frequency of assigning erroneous compound heterozygous genotypes
+* Experimental `--squish` changes gpenalty behavior to preferring simpler paths
+* Fix score's gpenalty
 
 # v1.0.2
 *January 19, 2025*
