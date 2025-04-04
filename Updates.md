@@ -4,6 +4,8 @@
 * New `--ab` allele balance threshold lowers frequency of assigning erroneous compound heterozygous genotypes
 * Experimental `--squish` changes gpenalty behavior to preferring simpler paths
 * Fix score's gpenalty
+* FORMAT/NE now uses neighborhood's start position for consistent labeling across samples
+
 
 # v1.0.2
 *January 19, 2025*
