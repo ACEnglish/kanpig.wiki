@@ -45,12 +45,12 @@ Another optional final filter we can apply is removing regions of the reference 
 Below is an example kanpig command that works generally well for genotyping multi-sample VCFs. 
 ```bash
 kanpig --input variant_graph.vcf.gz \
-       --bam sample.bam \
+       --reads sample.bam \
        --reference reference.fa \
        --sample my_sample \
        --hapsim 0.97 \
        --chunksize 500 \
-       --maxpaths 1000 \
+       --maxpaths 5000 \
        --gpenalty 0.04 \
     | bcftools sort -O z -o sample.vcf.gz
 ```
