@@ -40,7 +40,7 @@ tabix variant_graph.vcf.gz
 Another optional final filter we can apply is removing regions of the reference with an abnormal number of variants. This will help kanpig's runtime and will help exclude variants in problematic regions early. See [truvari documentation](https://github.com/ACEnglish/truvari/wiki/Collapse-on-Regions-with-a-High%E2%80%90Density-of-SVs) for details on how to make a bed file that excludes high density regions which can be used by kanpig.
 
 
-#### Step 4: Running kanpig
+### Step 4: Running kanpig
 
 Below is an example kanpig command that works generally well for genotyping multi-sample VCFs. 
 ```bash
@@ -56,7 +56,7 @@ kanpig --input variant_graph.vcf.gz \
 ```
 Be sure to use the `--ploidy-bed` ([details](https://github.com/ACEnglish/kanpig?tab=readme-ov-file#--ploidy-bed)) if possible. and use `--bed` if you made the bed file in step 3 which excludes regions with high-density of SVs.
 
-#### Step 5: Creating the pVCF.
+### Step 5: Creating the pVCF.
 Since kanpig runs on a per-sample basis, you'll have one VCF for each sample. These SVs can be recombined to make the project level VCF. While recombining samples, we can also fill in some basic annotations and remove putative false positive variants which kanpig wasn't able to find support for in any sample.
 
 ```bash
