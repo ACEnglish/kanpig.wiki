@@ -1,6 +1,7 @@
-# v-dev
+# version-dev
 *in progress*
 
+* New command `kanpig trio` for joint genotyping a trio. (Experimental as of Jun 25).
 * misc
   * Code cleaning for reusability and easier creation of sub-commands
   * Removed `FORMAT/NE`. If `PS` tags aren't pulled from BAM, the neighborhood id for short-range phase groups will be used
