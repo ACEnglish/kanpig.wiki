@@ -5,6 +5,7 @@
 * misc
   * Code cleaning for reusability and easier creation of sub-commands
   * Removed `FORMAT/NE`. If `PS` tags aren't pulled from BAM, the neighborhood id for short-range phase groups will be used
+  * `.csi` cram indices now read.
 
 # v1.1.0
 *April 4, 2025*
