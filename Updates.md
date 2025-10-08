@@ -1,11 +1,15 @@
 # version-dev
 *in progress*
 
-* New command `kanpig trio` for joint genotyping a trio. (Experimental as of Jun 25).
-* misc
-  * Code cleaning for reusability and easier creation of sub-commands
-  * Removed `FORMAT/NE`. If `PS` tags aren't pulled from BAM, the neighborhood id for short-range phase groups will be used
-  * `.csi` cram indices now read.
+* Original `kanpig gt` command renamed to `kanpig germ`
+* New command `kanpig trio` for joint genotyping trio SVs
+* New command `kanpig mosaic` for joint genotyping low VAF SVs
+* Altered genotyping math to produce a more informative GQ
+* Symbolic deletions `<DEL>` can now be processed (must have `INFO/END`)
+* BAM/CRAM files can be read from remote URLs
+* Removed FORMAT/NE. If PS tags aren't pulled from BAM/plup, the neighborhood id for short-range phase groups will be used
+* Code cleaning for reusability and easier creation of sub-commands
+* Python rust bindings to expose plup parsing
 
 # v1.1.0
 *April 4, 2025*
