@@ -4,11 +4,13 @@
 * New command `kanpig trio` for joint genotyping trio SVs
 * New command `kanpig mosaic` for joint genotyping low VAF SVs
 * Symbolic deletions `<DEL>` can now be processed
+* Optional GQ calibration (see `gqcalibration/README.md`)
+* Optional `--rnames` output of `SVID \t read_name` supporting each SV (requires bam `--reads`, not plup)
 * BAM/CRAM files can be read from remote URLs 
 * Removed FORMAT/NE. If PS tags aren't pulled from BAM/plup, the neighborhood id for short-range phase groups will be used which is equal to the 1-based start position of the upstream most SV in the neighborhood
 * Comment line of kanpig version/command added to output VCF
-* Code cleaning for reusability and easier creation of sub-commands
 * Fixed math to produce more informative GQ and tiny bit better genotypes
+* Code cleaning for reusability and easier creation of sub-commands
 * Python rust bindings to expose plup parsing, kmer vectorization for scripting
 
 
