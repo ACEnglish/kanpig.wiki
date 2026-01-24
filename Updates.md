@@ -12,6 +12,7 @@
 * Fixed math to produce more informative GQ and tiny bit better genotypes
 * Code cleaning for reusability and easier creation of sub-commands
 * Python rust bindings to expose plup parsing, kmer vectorization for scripting
+* Functional testing foundations in `repo_utils/`
 
 
 # v1.1.0
