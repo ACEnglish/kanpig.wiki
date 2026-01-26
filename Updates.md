@@ -1,5 +1,5 @@
-# version-dev
-*in progress*
+# v2.0.0
+*January 26, 2026*
 
 * New command `kanpig trio` for joint genotyping trio SVs
 * New command `kanpig mosaic` for joint genotyping low VAF SVs
