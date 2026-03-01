@@ -1,3 +1,9 @@
+#v-dev
+*(in progress)*
+
+* Allow larger kmers (max 32), without the huge memory allocation overhead.
+* Fix python bindings with upgraded pyo3
+
 # v2.0.0
 *January 26, 2026*
 
@@ -14,6 +20,9 @@
 * Python rust bindings to expose plup parsing, kmer vectorization for scripting
 * Functional testing foundations in `repo_utils/`
 
+### Patches:
+* v2.0.1 - Minor patch of the dependencies so that bioconda can build/distribute.
+* v2.0.2 - Minor patch to fix PS tags when haplotagged reads aren't provided.  
 
 # v1.1.0
 *April 4, 2025*
