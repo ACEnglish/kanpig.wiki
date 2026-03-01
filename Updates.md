@@ -2,6 +2,7 @@
 *(in progress)*
 
 * Allow larger kmers (max 32), without the huge memory allocation overhead.
+* Changed defaults `--kmer 16 --minkfreq 1`, which should improve genotype consistency between samples.
 * Fix python bindings with upgraded pyo3
 
 # v2.0.0
