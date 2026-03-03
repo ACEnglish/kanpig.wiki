@@ -2,8 +2,8 @@
 *(in progress)*
 
 * Allow larger kmers (max 32), without the huge memory allocation overhead.
-* Changed defaults `--kmer 16 --minkfreq 1`, which should improve genotype consistency between samples.
-* Change default `--seqsim 0.60`. Larger kmers have more variability in their sequence similarity, so more matches are found at lower similarity.
+* Removed `--minkfreq` and expanded `--kmer` to dual coarse/fine kmer comparisons with `--coarse-kmer --fine-kmer`. 
+* Change default `--seqsim 0.80` and `--sizesim 0.85`.
 * Fix python bindings with upgraded pyo3
 
 # v2.0.0
